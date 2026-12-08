@@ -1,0 +1,1 @@
+// store information about one entity using key-value pairs
